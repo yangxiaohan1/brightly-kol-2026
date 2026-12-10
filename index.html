@@ -9,6 +9,8 @@
 :root{color-scheme:light;--ink:#142c29;--green:#155e51;--paper:#f4f6f1;--muted:#47625e;--line:#d1dfd7;--white:#fdfefa;font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink)}a{color:var(--green);text-underline-offset:.22em}a:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #a57a28;outline-offset:3px}.wrap{width:min(1110px,calc(100% - 36px));margin:auto}.hero{background:#103e37;color:#f3fcf4;padding:clamp(34px,7vw,90px) 0 30px}.hero a{color:#e1f8df}.context{margin:0 0 14px;color:#c7e8d9;font-size:.9rem;letter-spacing:.025em}h1{font-size:clamp(2.65rem,7vw,5rem);line-height:1;margin:0 0 14px;letter-spacing:-.05em}h2{margin:0 0 .45rem;font-size:clamp(1.25rem,3vw,1.73rem);line-height:1.3}h3{margin:.3rem 0 .5rem;font-size:1.05rem}.hero h2{font-weight:500}.scope{max-width:62ch;color:#e1f7ea;margin-bottom:1.5rem}.nav{display:flex;flex-wrap:wrap;gap:8px 22px}.nav a{font-size:.9rem}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:24px auto 0}.metric{padding:15px 19px;background:var(--white);display:grid;gap:.1rem}.metric strong{font:700 clamp(1.7rem,4vw,2.4rem)/1.2 ui-monospace,monospace}.metric span,.note,.meta{font-size:.88rem;color:var(--muted)}main section{margin:33px 0 39px;scroll-margin-top:12px}.panel{border:1px solid var(--line);background:var(--white);overflow:auto}.tablewrap{scrollbar-color:var(--line) var(--paper)}table{border-collapse:collapse;width:100%;font-size:.86rem;white-space:nowrap}.panel th,.panel td{padding:.52rem .9rem;border-bottom:1px solid var(--line);text-align:left}.panel tr:last-child td,.panel tr:last-child th{border-bottom:0}thead{background:#e4eee6}.missing{color:#76550e}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;list-style:none;padding:0}.steps li{padding:12px;background:#e5efe6;border:1px solid var(--line);display:grid;align-content:start;gap:.2rem}.steps small{color:var(--muted)}.filters{display:flex;gap:.6em;align-items:center;margin:.75rem 0}.filters select{font:inherit;padding:.3em .6em;border:1px solid #75958a;background:var(--white);border-radius:4px;color:var(--ink)}.evidence{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.entry{padding:14px 16px;background:var(--white);border:1px solid var(--line)}.entry .meta{margin:0}.entry dl{display:grid;grid-template-columns:3.1em 1fr;gap:.28em .4em;margin:.45rem 0 .65rem;font-size:.91rem}.entry dd{margin:0}.entry dt{color:var(--muted)}[hidden]{display:none!important}.sources{padding:0 0 24px}.sources summary{cursor:pointer;font-weight:650}.sources li{margin:.4rem 0}.pagefooter{border-top:1px solid var(--line);padding:13px 0 22px;color:var(--muted);font-size:.82rem}@media(max-width:650px){.wrap{width:calc(100% - 24px)}.evidence{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}.metric{padding:10px 9px}.metric span{font-size:.76rem}.panel th,.panel td{padding:.45rem .6rem}}
 
 .metric a{color:inherit}.ad-volume{font-variant-numeric:tabular-nums}.chip{color:var(--green)}.quiet{color:var(--muted)}.entry strong{color:var(--ink)}
+
+.wrap-cells{white-space:normal}.wrap-cells th{min-width:8em}.wrap-cells td{vertical-align:top;min-width:12em}#meta p{max-width:90ch}
 </style>
 </head>
 <body>
@@ -17,8 +19,8 @@
 <h1>Brighterly</h1>
 <h2>2026 年 KOL 合作与投放观察</h2>
 <p class="scope">核查对象为 <a href="https://brighterly.com/" target="_blank" rel="noopener noreferrer">brighterly.com ↗</a> 与官网链接的 Instagram 账号
-<a href="https://www.instagram.com/brighterly_/" target="_blank" rel="noopener noreferrer">@brighterly_ ↗</a>。达人、专家内容与广告素材逐月列示。</p>
-<nav class="nav" aria-label="看板导航"><a href="#monthly">月度量级</a><a href="#route">CTA 与链路</a><a href="#evidence">原帖明细</a><a href="#coverage">统计口径</a></nav>
+<a href="https://www.instagram.com/brighterly_/" target="_blank" rel="noopener noreferrer">@brighterly_ ↗</a>。基于公开材料核查 2026 年获客渠道、广告规模及跨平台达人合作。</p>
+<nav class="nav" aria-label="看板导航"><a href="#acquisition">获客路径</a><a href="#meta">Meta 投放</a><a href="#platforms">跨平台核查</a><a href="#monthly">月度量级</a><a href="#route">CTA 与链路</a><a href="#evidence">原帖明细</a><a href="#coverage">统计口径</a></nav>
 </div></header>
 <div class="wrap metrics" aria-label="样本概览">
 <div class="metric"><strong>1</strong><span>公开原帖确认的达人共创</span></div>
@@ -26,6 +28,39 @@
 <div class="metric"><strong>约 300</strong><span>Google 美国年度域名索引命中</span></div>
 </div>
 <main class="wrap">
+<section id="acquisition">
+<h2>品牌如何获客</h2>
+<p>SKELAR 的 Brighterly 获客岗位在 2026 年 10 月把 <strong>Meta 列为主要流量来源</strong>，称预算逐月增长，并写明 TikTok 已启动、与 Google 当时都处于研发或测试阶段。11 月的创意岗位要求有 Meta 广告实操经验，工作包括针对美国家长的问题写脚本、测试素材和扩大有效素材的投放。UGC、短剧情和叙事是岗位列出的创意能力。这些是公司对渠道和工作模式的公开披露。<a href="https://jobs.dou.ua/companies/skelar/vacancies/375612/?from=widget_company" target="_blank" rel="noopener noreferrer">获客岗位 ↗</a> · <a href="https://jobs.dou.ua/companies/skelar/vacancies/380682/?from=widget_similar" target="_blank" rel="noopener noreferrer">创意岗位 ↗</a></p>
+<div class="panel tablewrap" role="region" aria-label="可核实的获客入口" tabindex="0"><table class="wrap-cells">
+<thead><tr><th scope="col">渠道</th><th scope="col">可核实事实</th><th scope="col">下一步入口</th></tr></thead>
+<tbody>
+<tr><th scope="row">Meta 效果广告</th><td>公司称为主要流量渠道，预算金额和版位拆分未披露。</td><td>本次未查到可归属的广告原卡，因此素材 CTA 与着陆页归因未知。</td></tr>
+<tr><th scope="row">Google 广告</th><td>美国官网域名年度窗口约 300 个索引素材。已抽核文字广告。</td><td>广告索引指向品牌域名；抽检素材的逐条最终 URL 未显示。</td></tr>
+<tr><th scope="row">免费内容与搜索入口</th><td>分年级练习题、分数练习、成绩计算器与专家文章可独立访问。</td><td>内容页的免费试听按钮进入品牌预约问卷。<a href="https://brighterly.com/worksheets/3rd-grade-equivalent-fractions-worksheets/" target="_blank" rel="noopener noreferrer">练习页 ↗</a> · <a href="https://brighterly.com/calculator/weighted-grade-calculator/" target="_blank" rel="noopener noreferrer">计算器 ↗</a></td></tr>
+<tr><th scope="row">短视频、达人与媒体</th><td>品牌在 TikTok 和 YouTube 有家长端内容，Instagram 查到共创及专家回流。公开招聘也把创作者与 UGC 合作列入职责。</td><td>品牌 Bio、YouTube 说明栏或品牌文章可进入预约。<a href="https://www.youtube.com/watch?v=Q4Qf7XHPRNA" target="_blank" rel="noopener noreferrer">官方流程视频 ↗</a> · <a href="https://builtin.com/job/smm-manager/12821832" target="_blank" rel="noopener noreferrer">社媒岗位 ↗</a></td></tr>
+<tr><th scope="row">家长转介绍</th><td>推荐链接关联试听和首单。新客首订优惠 25%，满足条件的推荐人获 100 美元课程抵扣。</td><td>链接 → 免费试听 → 首订付款。<a href="https://brighterly.com/referral-program/" target="_blank" rel="noopener noreferrer">规则 ↗</a></td></tr>
+</tbody>
+</table></div>
+<p class="note">公开信息可以串起各入口到预约与首订的路径。各渠道带来的预约、成交、CAC 和收入份额没有公开归因数据。</p>
+</section>
+<section id="meta">
+<h2>Meta 体系广告规模</h2>
+<p><strong>全年商业投放规模未知。</strong>按广告资料库建议选中官网对应的 Brighterly Facebook Page（101081209101932），同时确认关联的 Instagram 名为 @brighterly_。官方主页的美国在投、全球在投及全球全部公开状态均无匹配。品牌名和官网域名的全球关键词检索，结果含 SKELAR 招聘、同名灯具及其他不相关广告。<a href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=US&amp;search_type=page&amp;view_all_page_id=101081209101932" target="_blank" rel="noopener noreferrer">美国在投 ↗</a> · <a href="https://www.facebook.com/ads/library/?active_status=all&amp;ad_type=all&amp;country=ALL&amp;search_type=page&amp;view_all_page_id=101081209101932" target="_blank" rel="noopener noreferrer">全球全部公开状态 ↗</a></p>
+<p>Meta 公开库覆盖当前在投广告及平台规定的历史档案。上述检索无法重建美国全年商业广告，也无法按 Facebook、Instagram、Messenger 与 Audience Network 汇总预算、投放量或曝光。10 月招聘披露与 12 月 11 日公开索引快照的时间口径不同。<a href="https://eu-es.facebook.com/ads/library" target="_blank" rel="noopener noreferrer">Meta 官方资料库说明 ↗</a></p>
+</section>
+<section id="platforms">
+<h2>Facebook、Instagram、TikTok 与 YouTube</h2>
+<div class="panel tablewrap" role="region" aria-label="平台核查结果" tabindex="0"><table class="wrap-cells">
+<thead><tr><th scope="col">平台</th><th scope="col">公开账号快照</th><th scope="col">2026 年核查结果</th></tr></thead>
+<tbody>
+<tr><th scope="row">Facebook</th><td>官方页约 5.2 万关注者。</td><td>品牌内容库按官方页检索全年截至 12 月 11 日，显示 0 项披露。公开帖子搜索受访问限制，达人合作总数未知。<a href="https://www.facebook.com/ads/library/branded_content/?id=101081209101932&amp;query=Brighterly&amp;target=facebook&amp;end_date=2026-12-12&amp;start_date=2026-01-01" target="_blank" rel="noopener noreferrer">披露查询 ↗</a></td></tr>
+<tr><th scope="row">Instagram</th><td>官方页约 5 万粉丝。</td><td>同一年度披露查询显示 0 项。品牌端和达人端的 Modash 记录与原帖共同确认 1 条共创，另有 7 条专家／机构内容。<a href="https://www.facebook.com/ads/library/branded_content/?id=17841449951196429&amp;query=Brighterly&amp;target=instagram&amp;end_date=2026-12-12&amp;start_date=2026-01-01" target="_blank" rel="noopener noreferrer">披露查询 ↗</a></td></tr>
+<tr><th scope="row">TikTok</th><td>品牌号约 1.36 万粉丝；平台读取快照。</td><td>人工查到品牌自发内容以及教师入职、面试或试课工作内容。Modash 合作索引未返回记录。本次没有核实到 2026 年家长端达人合作。历史创作者推广单列。<a href="https://www.tiktok.com/search?q=Brighterly%20math%20tutoring%20kids" target="_blank" rel="noopener noreferrer">平台检索 ↗</a></td></tr>
+<tr><th scope="row">YouTube</th><td>官方频道 688 订阅者。</td><td>人工查到品牌课程介绍和招聘相关视频。Modash 合作索引未返回记录。本次没有核实到 2026 年家长端达人合作。另找到 2025 年第三方测评。<a href="https://www.youtube.com/results?search_query=Brighterly+math+tutoring+review" target="_blank" rel="noopener noreferrer">平台检索 ↗</a></td></tr>
+</tbody>
+</table></div>
+<p class="note">各平台索引与公开帖子样本是调查下限。此表中 0 项是特定披露库的结果。平台外合同、私域内容、未披露的素材授权，以及已下架内容留有证据缺口。</p>
+</section>
 <section id="monthly">
 <h2>月度达人合作与广告规模</h2>
 <p class="note" id="month-note">达人和第三方内容按发布月归档。Google 为该月在美国展示过的索引素材数，允许跨月重复，点击数字可复查。12 月窗口截至 12 月 11 日。</p>
@@ -58,8 +93,8 @@
 </section>
 <section id="evidence">
 <h2>达人、内容与投放明细</h2>
-<p class="note">粉丝数为 2026 年 12 月 11 日 Modash 读取快照，发布时间的粉丝数未知。唯一核实的达人共创账号约 5.2 万粉丝。七个专家与机构账号的当前粉丝数介于 664 与 13,612，六个低于 1 万。</p>
-<div class="filters"><label for="kind">内容类型</label><select id="kind"><option value="">全部</option><option>达人共创</option><option>专家／机构内容</option><option>第三方提及</option><option>奖学金受益者</option><option>Google 广告</option></select></div>
+<p class="note">粉丝和订阅者数据取自 12 月 11 日的 Modash 或平台公开快照，发布时间的受众规模未知。唯一核实的达人共创账号约 5.2 万粉丝。七个专家与机构账号的当前粉丝数介于 664 与 13,612，六个低于 1 万。</p>
+<div class="filters"><label for="kind">内容类型</label><select id="kind"><option value="">全部</option><option>达人共创</option><option>专家／机构内容</option><option>第三方提及</option><option>奖学金受益者</option><option>Google 广告</option><option>品牌自有内容</option><option>媒体与创始人采访</option><option>历史推广／测评</option></select></div>
 <div class="evidence"><article class="entry" data-kind="达人共创"><p class="meta">2026-11-06 · 达人共创 · @leodefinitely · 52,440 粉丝</p><h3>孩子在家学习通常能持续多久？</h3><dl><dt>内容</dt><dd>Instagram Reel，Brighterly 和 Leo &amp; mom 在原帖共同署名。Modash 品牌端与达人端均记录这次合作。</dd><dt>CTA</dt><dd>邀请家长回答孩子平时的学习时长。可见文案未给出试课链接或优惠码。</dd><dt>链路</dt><dd>Reel → 评论互动。个别点击与付费放大记录待核。</dd></dl><a href="https://www.instagram.com/brighterly_/reel/DfX8tS_IHjt/" target="_blank" rel="noopener noreferrer">原帖／广告详情 ↗</a></article>
 <article class="entry" data-kind="专家／机构内容"><p class="meta">2026-07-09 · 专家／机构内容 · @creativecabcompany · 1,233 粉丝</p><h3>识别阅读障碍的早期信号</h3><dl><dt>内容</dt><dd>图书作者账号分享 Lynn 被 Brighterly 专题引用的消息，以家庭经历解释为什么要尽早寻求支持。</dd><dt>CTA</dt><dd>阅读全文。</dd><dt>链路</dt><dd>原帖 → 提及 Brighterly 文章；文案所写域名为 Brighterly.org，实际去向未核实。</dd></dl><a href="https://www.instagram.com/creativecabcompany/p/DajANjeN8pS/" target="_blank" rel="noopener noreferrer">原帖／广告详情 ↗</a></article>
 <article class="entry" data-kind="专家／机构内容"><p class="meta">2026-07-08 · 专家／机构内容 · @happydayplay · 13,612 粉丝</p><h3>如何减少暑假学习退步</h3><dl><dt>内容</dt><dd>幼儿与家庭教育账号分享创始人被引述的学习建议，包括共读、用地图或食谱做实际练习。</dd><dt>CTA</dt><dd>阅读暑期学习指南。</dd><dt>链路</dt><dd>帖子 → Brighterly 暑期学习文章。文章提供常驻试听入口。</dd></dl><a href="https://www.instagram.com/happydayplay/p/DagRfSnwuiS/" target="_blank" rel="noopener noreferrer">原帖／广告详情 ↗</a> · <a href="https://brighterly.com/blog/summer-learning-loss/" target="_blank" rel="noopener noreferrer">品牌相关页面 ↗</a></article>
@@ -71,14 +106,20 @@
 <article class="entry" data-kind="第三方提及"><p class="meta">2026-06-11 · 第三方提及 · @thereadingsafe · 61 粉丝</p><h3>儿童阅读困难与早期干预</h3><dl><dt>内容</dt><dd>阅读教育账号把 Brighterly 列为来源，帖内推广自己的阅读支持服务。</dd><dt>CTA</dt><dd>了解发布者自己的服务。</dd><dt>链路</dt><dd>第三方帖引用 Brighterly；可见文案未建立品牌获客链路。</dd></dl><a href="https://www.instagram.com/thereadingsafe/p/DZcx97-EYdp/" target="_blank" rel="noopener noreferrer">原帖／广告详情 ↗</a></article>
 <article class="entry" data-kind="奖学金受益者"><p class="meta">2026-09-15 · 奖学金受益者 · @priscilla.gainer · 234 粉丝</p><h3>数学奖学金获奖分享</h3><dl><dt>内容</dt><dd>获奖家庭公布奖学金结果，品牌官网另有正式公示。</dd><dt>CTA</dt><dd>分享获奖消息。</dd><dt>链路</dt><dd>家庭分享 → 品牌标记；公开奖学金项目可独立查看。</dd></dl><a href="https://www.instagram.com/priscilla.gainer/p/DdSp-l1jQnW/" target="_blank" rel="noopener noreferrer">原帖／广告详情 ↗</a> · <a href="https://brighterly.com/scholarship/" target="_blank" rel="noopener noreferrer">品牌相关页面 ↗</a></article>
 <article class="entry" data-kind="Google 广告"><p class="meta">2026-12-10 · Google 广告</p><h3>美国文字广告样本 · CR03020192080237428737</h3><dl><dt>内容</dt><dd>广告主为 QUANTUM ADVERTISING SP ZOO。Google 透明度中心显示为文字广告，最后展示日期为 12 月 10 日。</dd><dt>CTA</dt><dd>详情页未显示可核实的文案与 CTA。</dd><dt>链路</dt><dd>brighterly.com 域名查询命中。素材级最终 URL 待核。</dd></dl><a href="https://adstransparency.google.com/advertiser/AR09699719781548032001/creative/CR03020192080237428737?region=US" target="_blank" rel="noopener noreferrer">原帖／广告详情 ↗</a></article>
-<article class="entry" data-kind="Google 广告"><p class="meta">2026-12-10 · Google 广告</p><h3>美国文字广告样本 · CR15466419365972279297</h3><dl><dt>内容</dt><dd>同一广告 ID 可在 1–6 月的域名窗口检索到。广告详情显示最后展示日期为 12 月 10 日。</dd><dt>CTA</dt><dd>详情页未显示可核实的文案与 CTA。</dd><dt>链路</dt><dd>brighterly.com 域名查询命中。素材级最终 URL 待核。</dd></dl><a href="https://adstransparency.google.com/advertiser/AR09699719781548032001/creative/CR15466419365972279297?region=US" target="_blank" rel="noopener noreferrer">原帖／广告详情 ↗</a></article></div>
+<article class="entry" data-kind="Google 广告"><p class="meta">2026-12-10 · Google 广告</p><h3>美国文字广告样本 · CR15466419365972279297</h3><dl><dt>内容</dt><dd>同一广告 ID 可在 1–6 月的域名窗口检索到。广告详情显示最后展示日期为 12 月 10 日。</dd><dt>CTA</dt><dd>详情页未显示可核实的文案与 CTA。</dd><dt>链路</dt><dd>brighterly.com 域名查询命中。素材级最终 URL 待核。</dd></dl><a href="https://adstransparency.google.com/advertiser/AR09699719781548032001/creative/CR15466419365972279297?region=US" target="_blank" rel="noopener noreferrer">原帖／广告详情 ↗</a></article>
+<article class="entry" data-kind="品牌自有内容"><p class="meta">2026-11-13 · 品牌自有内容 · TikTok · @brighterly_learning · 13,600 粉丝</p><h3>课后继续练习数学、阅读和作业</h3><dl><dt>内容</dt><dd>品牌账号发布的家长向短视频，说明课后练习和作业支持。账号公开简介与品牌 K–12 数学及阅读产品一致。</dd><dt>CTA</dt><dd>了解孩子可以如何练习；可见说明栏未给出独立试听链接。</dd><dt>链路</dt><dd>TikTok 短视频 → 品牌主页；观察时主页可见简介，未核实到可点外链。</dd></dl><a href="https://www.tiktok.com/@brighterly_learning/video/7707333183704124692" target="_blank" rel="noopener noreferrer">原帖／广告详情 ↗</a></article>
+<article class="entry" data-kind="品牌自有内容"><p class="meta">2026-08-21 · 品牌自有内容 · YouTube · @brighterly · 688 订阅者</p><h3>学生如何使用 Brighterly</h3><dl><dt>内容</dt><dd>官方频道的课程流程短片，介绍 K–12 数学与阅读。核查时约 2,824 次观看。</dd><dt>CTA</dt><dd>说明栏直达课程预约问卷。</dd><dt>链路</dt><dd>官方 YouTube 视频说明栏 → 品牌预约问卷。</dd></dl><a href="https://www.youtube.com/watch?v=Q4Qf7XHPRNA" target="_blank" rel="noopener noreferrer">原帖／广告详情 ↗</a> · <a href="https://land.brighterly.com/registration-quiz" target="_blank" rel="noopener noreferrer">品牌相关页面 ↗</a></article>
+<article class="entry" data-kind="媒体与创始人采访"><p class="meta">2026-10-22 · 媒体与创始人采访 · 独立播客</p><h3>EdTech Week 创始人访谈</h3><dl><dt>内容</dt><dd>Trending in Education 访问创始人，讨论真人导师、AI 自学工具与美国课程。页面明确标出创始人、节目方和活动场景。</dd><dt>CTA</dt><dd>了解品牌和节目。</dd><dt>链路</dt><dd>节目文字页 → 品牌官网。</dd></dl><a href="https://trendingineducation.com/2026/10/from-ukraine-to-edtech-brighterlys-journey/" target="_blank" rel="noopener noreferrer">原帖／广告详情 ↗</a> · <a href="https://brighterly.com/" target="_blank" rel="noopener noreferrer">品牌相关页面 ↗</a></article>
+<article class="entry" data-kind="历史推广／测评"><p class="meta">2023-01-05 · 历史推广／测评 · TikTok · @professor_patsy · 463,300 粉丝</p><h3>历史样本 · 提升孩子的数学技能</h3><dl><dt>内容</dt><dd>教师内容创作者发布面向家长的 Brighterly 推介，带品牌和在线数学标签。付费关系未核实。</dd><dt>CTA</dt><dd>宣传提升数学技能；未核实专属折扣码。</dd><dt>链路</dt><dd>原帖正文标记品牌；历史落地链接未知。</dd></dl><a href="https://www.tiktok.com/@professor_patsy/video/7184981114954485038" target="_blank" rel="noopener noreferrer">原帖／广告详情 ↗</a></article>
+<article class="entry" data-kind="历史推广／测评"><p class="meta">2025-07-04 · 历史推广／测评 · YouTube · @TCGALPHA-n5n · 2,350 订阅者</p><h3>历史样本 · 第三方 Brighterly 课程测评</h3><dl><dt>内容</dt><dd>测评涵盖课程和导师，也提到退款政策与技术问题。公开说明栏未见联盟链接或赞助披露。</dd><dt>CTA</dt><dd>了解课程优缺点。</dd><dt>链路</dt><dd>说明栏未核实到品牌试课入口。</dd></dl><a href="https://www.youtube.com/watch?v=tSuH13KgWZk" target="_blank" rel="noopener noreferrer">原帖／广告详情 ↗</a></article>
+<article class="entry" data-kind="历史推广／测评"><p class="meta">2023 · 历史推广／测评 · 独立播客</p><h3>历史样本 · Simple Homeschool 播客赞助</h3><dl><dt>内容</dt><dd>节目原页明确披露 Brighterly Online Math 赞助，受众为家庭教育家长。</dd><dt>CTA</dt><dd>通过赞助商链接了解在线数学课。</dd><dt>链路</dt><dd>节目页 → Brighterly 产品站。</dd></dl><a href="https://simplehomeschool.net/relationship-centered/" target="_blank" rel="noopener noreferrer">原帖／广告详情 ↗</a></article></div>
 </section>
 <section id="coverage" class="sources">
 <h2>统计口径</h2>
 <ul>
 <li>Modash 以官网链接的 Instagram 账号查询。最近一年品牌端、达人端各检出同一条合作，历史池另有 6 条属于 2024–2025 年。该条记录为 11 月 5 日 21:01 UTC，Instagram 核查界面显示 11 月 6 日。原帖双署名可核实，未见付费披露。</li>
 <li>人工复核品牌被标记的原帖。专家和机构帖中有公开受访、提供专业意见或引用品牌内容的记录，付款情况未知。另有一条阅读机构引用，以及一条奖学金家庭分享。其他账号同名误报或无法打开的线索没有纳入月度量级。<a href="https://www.instagram.com/brighterly_/tagged/" target="_blank" rel="noopener noreferrer">品牌被标记内容 ↗</a></li>
-<li>Meta 美国在投检索以品牌名及域名均未命中。该结果只代表观察时的索引窗口。<a href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=US&amp;q=Brighterly&amp;search_type=keyword_unordered" target="_blank" rel="noopener noreferrer">Meta 在投检索 ↗</a></li>
+<li>历史推广、测评、创始人采访、品牌自有内容、纯招聘内容和公开商业广告均独立于达人共创月表。</li>
 <li>Google 口径为官网域名、美国展示、太平洋时间，年度查询区间为 1 月 1 日至 12 月 11 日。Google 和 Meta 索引均无法确认某条达人 Reel 是否被付费放大。<a href="https://adstransparency.google.com/?region=US&amp;domain=brighterly.com&amp;start-date=2026-01-01&amp;end-date=2026-12-11" target="_blank" rel="noopener noreferrer">Google 年度查询 ↗</a></li>
 </ul>
 </section>
